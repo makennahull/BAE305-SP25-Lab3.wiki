@@ -10,7 +10,13 @@ The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., 
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+-Resistors (2.2Ω, 270Ω, 1kΩ)
+- An LED
+- A sliding switch
+- An electric motor
+- A NTE 125 diode
+- A 1kΩ trimmer potentiometer
+- A TIP31C transistor 
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -71,21 +77,48 @@ void recvWithEndMarker() {
 }
 ```
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+**Table 1: Real values of the resistors**
+|Resistor(nominal value)|Actual Value(&Omega;)|
+|----------|----------|
+|100K|99.89K|
+|21|45|
 
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
+**Table 2: Measurements in a Circuit with an LED directly connected to a switch****
+|Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|T1|4.99|4.99|
+|T2|||
+|T3|||
+|Component|Voltage Across (Switch On)| Voltage Across (Switch Off)|
+|R1|||
+|LED1||
+|S1|||
+|||
+||Current Through (Switch On)| Current Through (Switch Off)|
+|LED1||
+
+**Table 3:Measurements on a circuit with an LED Connected Through a Transistor**
+|Test Point|Voltage (Switch On)|Voltage (Switch Off)|
+|----------|----------|----------|
+|T2||
+|T3(VCE)||
+|T5(VBE)||
+|T6||
+|Component|Voltage Across (Switch On)|Current Through (SWitch Off)|
+|R1||
+|LED1||
+|R2||
+|S1||
+||Current Through (Switch On)|Current Through (Switch Off)|
+|LED1(IC)||
+|R2(IB)||
+
+
+
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
