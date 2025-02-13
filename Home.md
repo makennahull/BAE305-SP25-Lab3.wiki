@@ -99,6 +99,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We set the DMM to current
 - We connected the DMM in series with each component and recorded the current for each brightness level of the LED in Table 3????
 
+5. We calculated gain.
+- We divided I<sub>C</sub> (the current through LED1) by I<sub>B</sub> (the current through R2) for each brightness level of the LED
 
 # Test Equipment
 1. Fluke 87 V DMM
