@@ -53,10 +53,10 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ### Circuit 2
 1. We built the circuit in Figure 2.
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 2.png">
 </p>
 <p align="center">
-  <em>Figure 1. Circuit 1</em>
+  <em>Figure 2. Circuit 2</em>
 </p>
 
 2. 
