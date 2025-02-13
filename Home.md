@@ -102,7 +102,7 @@ IMG_7354.jpg
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/IMG_7360.jpg">
 </p>
 <p align="center">
-  <em>Figure 5. Circuit 3 on Breadboard</em>
+  <em>Figure 6. Circuit 3 on Breadboard</em>
 </p>
 
 2. We measured the voltage at each test point in Figure 5.
