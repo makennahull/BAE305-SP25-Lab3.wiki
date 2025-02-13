@@ -59,8 +59,9 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 **Table 1: Real values of the resistors**
 |Resistor(nominal value)|Actual Value(&Omega;)|
 |----------|----------|
-|100K|99.89K|
-|21|45|
+|270|269|
+|1k|.99k|
+|2.2|2.3|
 
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
