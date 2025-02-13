@@ -70,35 +70,48 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
+# Test Results
+The results obtained for step 1.2 of this lab are shown in the table below.
+
+**Table 1: Real values of the resistors**
+|Resistor(nominal value)|Actual Value(&Omega;)|
+|----------|----------|
+|270|269|
+|1k|.99k|
+|2.2|2.3|
+
+2. The results obtained for step 1.2 of this lab are shown in the table below.
 **Table 2: Measurements in a Circuit with an LED directly connected to a switch****
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
 |T1|4.99|4.99|
-|T2|||
-|T3|||
+|T2|1.81|4.99|
+|T3|0.001|3.7|
+|T4|0|0|
 |Component|Voltage Across (Switch On)| Voltage Across (Switch Off)|
-|R1|||
-|LED1||
-|S1|||
-|||
+|R1|3.16|0|
+|LED1|1.82|0.022|
+|S1|0.002|3.7|
 ||Current Through (Switch On)| Current Through (Switch Off)|
-|LED1||
+|LED1|0.013|0|
 
+The results obtained from step 3 of this lab are shown in the table below.
 **Table 3:Measurements on a circuit with an LED Connected Through a Transistor**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
-|T2||
-|T3(VCE)||
-|T5(VBE)||
-|T6||
+|T2|1.84|4.99|
+|T3(VCE)|0.024|3.7|
+|T5(VBE)|.701|.005|
+|T6||4.98|.001|
 |Component|Voltage Across (Switch On)|Current Through (SWitch Off)|
-|R1||
-|LED1||
-|R2||
-|S1||
+|R1|3.1|0|
+|LED1|1.81|.010|
+|R2|4.28|0|
+|S1|0|4.5|
 ||Current Through (Switch On)|Current Through (Switch Off)|
-|LED1(IC)||
-|R2(IB)||
+|LED1(I<sub>C</sub>)|.003|.003|
+|R2(I<sub>B</sub>)|.001|.001|
+
 
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
