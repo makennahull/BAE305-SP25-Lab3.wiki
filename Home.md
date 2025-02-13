@@ -1,12 +1,13 @@
 # Laboratory Report for Lab 3 of BAE305 Spring 2024
 # Lab 3 – Let's Switch: Transistors as Switches
 * By: Leah Moylan and Makenna Hull
+*Date Submitted: February 17th, 2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn about transistors and diodes, more specifically, a bipolar junction transistor (BJT). In this lab, we controlled the current in a motor and an LED using a switch and a BJT. 
 
-# Materials
+# Materials 
 - Resistors (2.2Ω, 270Ω, 1kΩ)
 - An LED
 - A sliding switch
