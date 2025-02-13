@@ -27,6 +27,12 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We recorded the measured resistance.
 
 2. We built the following circuit.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
+</p>
+<p align="center">
+  <em>Figure 1. Circuit 1</em>
+</p>
 
 
 1. What *YOU* did. How *YOU* did it.
@@ -35,12 +41,6 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. 
 
-<p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
-</p>
-<p align="center">
-  <em>Figure 1. Circuit 1</em>
-</p>
 
 
 # Test Equipment
