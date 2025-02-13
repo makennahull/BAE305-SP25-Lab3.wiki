@@ -26,7 +26,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We placed one lead on each side of the resistor.
 - We recorded the measured resistance.
 
-2. We built the following circuit.
+2. We built the circuit in Figure 1.
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
 </p>
@@ -51,7 +51,15 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off
 
 ### Circuit 2
+1. We built the circuit in Figure 2.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
+</p>
+<p align="center">
+  <em>Figure 1. Circuit 1</em>
+</p>
 
+2. 
 
 
 
