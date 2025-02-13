@@ -34,6 +34,11 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
   <em>Figure 1. Circuit 1</em>
 </p>
 
+3. We measured the voltage at each test point in Figure 1.
+- We set the DMM to voltage
+- We connected the black lead to ground
+- We connected the red lead to one test point at a time
+
 
 1. What *YOU* did. How *YOU* did it.
 2. We solder the resistors to a solder bread board.
