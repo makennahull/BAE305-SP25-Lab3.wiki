@@ -127,7 +127,7 @@ IMG_7354.jpg
 ### Circuit 4
 1. We built the circuit in Figure 7.
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 4">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 4.png">
 </p>
 <p align="center">
   <em>Figure 7. Circuit 4 Schematic</em>
