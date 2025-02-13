@@ -74,6 +74,14 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We set the DMM to current
 - We connected the DMM in series with each component and recorded the current of each with the switch on and with the switch off in Table 2????
 
+### Circuit 3
+1. We built the circuit in Figure 3.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 3.png">
+</p>
+<p align="center">
+  <em>Figure 3. Circuit 3</em>
+</p>
 
 
 1. What *YOU* did. How *YOU* did it.
