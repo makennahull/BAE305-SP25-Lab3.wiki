@@ -36,10 +36,10 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We made contact of the soldering iron, the component to be soldered, and some solder. 
 
 <p align="center">
-<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
 </p>
 <p align="center">
-  <em>Caption goes here too</em>
+  <em>Figure 1. Circuit 1</em>
 </p>
 
 
