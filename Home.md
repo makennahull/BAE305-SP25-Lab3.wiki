@@ -99,7 +99,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+* To measure the capacitance of the capacitor we used the DMM in mode X
+
+
 
 
 # Test Results
@@ -112,19 +114,7 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 |1k|.99k|
 |2.2|2.3|
 
-2. The results obtained for step 1.2 of this lab are shown in the table below.
-
-# Test Results
-The results obtained for step 1.2 of this lab are shown in the table below.
-
-**Table 1: Real values of the resistors**
-|Resistor(nominal value)|Actual Value(&Omega;)|
-|----------|----------|
-|270|269|
-|1k|.99k|
-|2.2|2.3|
-
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+2. The results obtained for step 2 of this lab are shown in the table below.
 **Table 2: Measurements in a Circuit with an LED directly connected to a switch****
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
@@ -144,8 +134,8 @@ The results obtained from step 3 of this lab are shown in the table below.
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
 |T2|1.84|4.99|
-|T3(VCE)|0.024|3.7|
-|T5(VBE)|.701|.005|
+|T3(V<sub>CE</sub>)|0.024|3.7|
+|T5(V<sub>BE</sub>)|.701|.005|
 |T6||4.98|.001|
 |Component|Voltage Across (Switch On)|Current Through (SWitch Off)|
 |R1|3.1|0|
@@ -156,9 +146,39 @@ The results obtained from step 3 of this lab are shown in the table below.
 |LED1(I<sub>C</sub>)|.003|.003|
 |R2(I<sub>B</sub>)|.001|.001|
 
+The results obtained from step 4 of this lab are shown in the table below.
+**Table 4: Controlling LED Current Using a Transistor**
+|Test Point|Voltage (Dim LED)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Bright LED| 
+|----------|----------|----------|----------|----------|
+|T2|4.78|1.85|1.83||1.83|
+|T3 (V<sub>CE</sub>)|3.17|0.39|0.043|0.034|
+|T5 (V<sub>BE</sub>)|.56|1.65|2.53|4.98|
+|T6|.57|1.65|2.53|4.98|
+|Component|Voltage Across (Dim LED)|Voltage Across (Midpoint 1)|Voltage Across (Midpoint 2)|Voltage Across (Bright LED)|
+|R1|.19|3.13|3.15|3.16|
+|LED1|1.62|1.81|1.81|1.81|
+|R2|0.008|0.988|1.86|4.28|
+||Current Through (Dim LED) Amps|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Bright LED)|
+|LED1(I<sub>C</sub>)|0.005|0.001|0.002|0.01|
+|R2(I<sub>B</sub>)|0.002|0.002|0.002|0.003|
+|Gain(I<sub>C</sub>)|0.25|0.5|1|3.33|
 
-
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+The results obtained from step 5 of this lab are shown in the table below.
+**Table 5: Controlling Motor Current and Speed Using a Transistor**
+|Test Point|Voltage (Slow Motor)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Fast Motor)|
+|----------|----------|----------|----------|----------|
+|T2|4.86|4.81|4.79|4.78|
+|T3(V<sub>CE</sub>)|3.48|1.23|.22|0.1|
+|T5(V<sub>BE</sub>)|0.66|0.68|0.69|0.71|
+|T6|1.04|1.19|1.45|4.96|
+|Component|Voltage Across (Slow Motor)|Voltage Across (Midpoint 1)|Voltage Across (Midpoint 2)|VOltage Across (Fast Motor)|
+|R1|0.118|0.158|0.184|0.180|
+|M1|1.42|3.58|4.56|4.64|
+|R2|0.38|0.51|0.77|4.26|
+||Current Through(Slow Motor)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through(Fast Motor)|
+|M1(I<sub>C</sub>)|0.005|0.008|0.02|0.03|
+|R2(I<sub>B</sub>)|0.003|0.004|0.005|.006|
+|Gain(I<sub>C</sub>/I<sub>B</sub>)|1.67|2|4|5|
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
