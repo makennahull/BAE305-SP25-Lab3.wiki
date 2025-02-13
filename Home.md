@@ -99,9 +99,6 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We set the DMM to current
 - We connected the DMM in series with each component and recorded the current for each brightness level of the LED in Table 3????
 
-5. We calculated gain.
-- We divided I<sub>C</sub> (the current through LED1) by I<sub>B</sub> (the current through R2) for each brightness level of the LED
-
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -113,17 +110,6 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
 
-# Test Results
-The results obtained for step 1.2 of this lab are shown in the table below.
-
-**Table 1: Real values of the resistors**
-|Resistor(nominal value)|Actual Value(&Omega;)|
-|----------|----------|
-|270|269|
-|1k|.99k|
-|2.2|2.3|
-
-2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 # Test Results
 The results obtained for step 1.2 of this lab are shown in the table below.
