@@ -154,6 +154,39 @@ The results obtained from step 3 of this lab are shown in the table below.
 |R2(I<sub>B</sub>)|.001|.001|
 
 
+The results obtained from step 4 of this lab are shown in the table below.
+**Table 4: Controlling LED Current Using a Transistor**
+|Test Point|Voltage (Dim LED)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Bright LED| 
+|----------|----------|----------|----------|----------|
+|T2|4.78|1.85|1.83||1.83|
+|T3 (V<sub>CE</sub>)|3.17|0.39|0.043|0.034|
+|T5 (V<sub>BE</sub>)|.56|1.65|2.53|4.98|
+|T6|.57|1.65|2.53|4.98|
+|Component|Voltage Across (Dim LED)|Voltage Across (Midpoint 1)|Voltage Across (Midpoint 2)|Voltage Across (Bright LED)|
+|R1|.19|3.13|3.15|3.16|
+|LED1|1.62|1.81|1.81|1.81|
+|R2|0.008|0.988|1.86|4.28|
+||Current Through (Dim LED) Amps|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Bright LED)|
+|LED1(I<sub>C</sub>)|0.005|0.001|0.002|0.01|
+|R2(I<sub>B</sub>)|0.002|0.002|0.002|0.003|
+|Gain(I<sub>C</sub>)|0.25|0.5|1|3.33|
+
+The results obtained from step 5 of this lab are shown in the table below.
+**Table 5: Controlling Motor Current and Speed Using a Transistor**
+|Test Point|Voltage (Slow Motor)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Fast Motor)|
+|----------|----------|----------|----------|----------|
+|T2|4.86|4.81|4.79|4.78|
+|T3(V<sub>CE</sub>)|3.48|1.23|.22|0.1|
+|T5(V<sub>BE</sub>)|0.66|0.68|0.69|0.71|
+|T6|1.04|1.19|1.45|4.96|
+|Component|Voltage Across (Slow Motor)|Voltage Across (Midpoint 1)|Voltage Across (Midpoint 2)|VOltage Across (Fast Motor)|
+|R1|0.118|0.158|0.184|0.180|
+|M1|1.42|3.58|4.56|4.64|
+|R2|0.38|0.51|0.77|4.26|
+||Current Through(Slow Motor)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through(Fast Motor)|
+|M1(I<sub>C</sub>)|0.005|0.008|0.02|0.03|
+|R2(I<sub>B</sub>)|0.003|0.004|0.005|.006|
+|Gain(I<sub>C</sub>/I<sub>B</sub>)|1.67|2|4|5|
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
