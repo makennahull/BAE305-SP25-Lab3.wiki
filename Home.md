@@ -134,7 +134,7 @@ IMG_7354.jpg
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 4">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/IMG_7361.jpg">
 </p>
 <p align="center">
   <em>Figure 8. Circuit 4 on Breadboard</em>
