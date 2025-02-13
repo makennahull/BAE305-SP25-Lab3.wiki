@@ -20,10 +20,14 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
+
 1. We used the DMM to measure resistance of the three provided resistors.
 - We set the DMM to resistance.
 - We placed one lead on each side of the resistor.
 - We recorded the measured resistance.
+
+2. We built the following circuit.
+
 
 1. What *YOU* did. How *YOU* did it.
 2. We solder the resistors to a solder bread board.
