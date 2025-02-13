@@ -36,8 +36,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 
 3. We measured the voltage at each test point in Figure 1.
 - We set the DMM to voltage
-- We connected the black lead to ground
-- We connected the red lead to one test point at a time
+- We connected the black lead to ground (T4)
+- We connected the red lead to one test point at a time and recorded the voltage
 
 
 1. What *YOU* did. How *YOU* did it.
