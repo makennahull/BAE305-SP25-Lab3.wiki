@@ -22,9 +22,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 
 ### Circuit 1
 1. We used the DMM to measure resistance of the three provided resistors.
-- We set the DMM to resistance.
-- We placed one lead on each side of the resistor.
-- We recorded the measured resistance.
+- We set the DMM to resistance
+- We placed one lead on each side of the resistor
+- We recorded the measured resistances in Table 1
 
 2. We built the circuit in Figure 1.
 <p align="center">
@@ -45,18 +45,18 @@ IMG_7354.jpg
 3. We measured the voltage at each test point in Figure 1.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
-- We connected the red lead to one test point at a time and recorded the voltage in Table 1?????? while the switch was on
+- We connected the red lead to one test point at a time and recorded the voltage in Table 2 while the switch was on
 - We repeated the above step with the switch off
 
 4. We measured the voltage across three components in Figure 1.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 1???? for R1, LED1, and S1 with the switch on and with the switch off
+- We recorded voltages in Table 2 for R1, LED1, and S1 with the switch on and with the switch off
 
 5. We measured the current through LED1 in Figure 1.
 - We set the DMM to current
 - We disconnected the leg of the LED1 closest to R1
-- We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off in Table 1????
+- We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off in Table 2
 
 ### Circuit 2
 1. We built the circuit in Figure 3.
@@ -77,17 +77,17 @@ IMG_7354.jpg
 2. We measured the voltage at each test point in Figure 3.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
-- We connected the red lead to one test point at a time and recorded the voltage while the switch was on in Table 2???
+- We connected the red lead to one test point at a time and recorded the voltage while the switch was on in Table 3
 - We repeated the above step with the switch off
 
 3. We measured the voltage across four components in Figure 3.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 2???? for R1, LED1, R2, and S1 with the switch on and with the switch off
+- We recorded voltages in Table 3 for R1, LED1, R2, and S1 with the switch on and with the switch off
 
 4. We measured the current through LED1 and R2 in Figure 3.
 - We set the DMM to current
-- We connected the DMM in series with each component and recorded the current of each with the switch on and with the switch off in Table 2????
+- We connected the DMM in series with each component and recorded the current of each with the switch on and with the switch off in Table 3
 
 ### Circuit 3
 1. We built the circuit in Figure 5.
@@ -108,18 +108,18 @@ IMG_7354.jpg
 2. We measured the voltage at each test point in Figure 5.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
-- We connected the red lead to one test point at a time and recorded the voltage in Table 3???
+- We connected the red lead to one test point at a time and recorded the voltage in Table 4
 - We completed the above steps at four levels of brightness for the LED (dim, midpoint 1, midpoint 2, and bright)
 - We adjusted the brightness of the LED by turning the potentiometer
 
 3. We measured the voltage across three components in Figure 5.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 3???? for R1, LED1, and R2 for each of the four LED brightness levels
+- We recorded voltages in Table 4 for R1, LED1, and R2 for each of the four LED brightness levels
 
 4. We measured the current through LED1 and R2 in Figure 5.
 - We set the DMM to current
-- We connected the DMM in series with each component and recorded the current for each brightness level of the LED in Table 3????
+- We connected the DMM in series with each component and recorded the current for each brightness level of the LED in Table 4
 
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through LED1) by I<sub>B</sub> (the current through R2) for each brightness level of the LED
@@ -143,18 +143,18 @@ IMG_7354.jpg
 2. We measured the voltage at each test point in Figure 7.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
-- We connected the red lead to one test point at a time and recorded the voltage in Table 3???
+- We connected the red lead to one test point at a time and recorded the voltage in Table 5
 - We completed the above steps at four speeds of the motor (slow, midpoint 1, midpoint 2, and fast)
 - We adjusted the speed of the motor by turning the potentiometer
 
 3. We measured the voltage across three components in Figure 7.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 3???? for R1, M1, and R2 for each of the four motor speeds
+- We recorded voltages in Table 5 for R1, M1, and R2 for each of the four motor speeds
 
 4. We measured the current through M1 and R2 in Figure 7.
 - We set the DMM to current
-- We connected the DMM in series with each component and recorded the current for each of the four motor speeds in Table 3????
+- We connected the DMM in series with each component and recorded the current for each of the four motor speeds in Table 5
 
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through M1) by I<sub>B</sub> (the current through R2) for each motor speed
