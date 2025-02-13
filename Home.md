@@ -124,6 +124,21 @@ IMG_7354.jpg
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through LED1) by I<sub>B</sub> (the current through R2) for each brightness level of the LED
 
+### Circuit 4
+1. We built the circuit in Figure 7.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 4">
+</p>
+<p align="center">
+  <em>Figure 7. Circuit 4 Schematic</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 4">
+</p>
+<p align="center">
+  <em>Figure 8. Circuit 4 on Breadboard</em>
+</p>
 
 
 # Test Equipment
