@@ -31,8 +31,16 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
 </p>
 <p align="center">
-  <em>Figure 1. Circuit 1</em>
+  <em>Figure 1. Circuit 1 Schematic</em>
 </p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/IMG_7354.jpg">
+</p>
+<p align="center">
+  <em>Figure 2. Circuit 1 on Breadboard</em>
+</p>
+IMG_7354.jpg
 
 3. We measured the voltage at each test point in Figure 1.
 - We set the DMM to voltage
@@ -51,12 +59,19 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off in Table 1????
 
 ### Circuit 2
-1. We built the circuit in Figure 2.
+1. We built the circuit in Figure 3.
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 2.png">
 </p>
 <p align="center">
-  <em>Figure 2. Circuit 2</em>
+  <em>Figure 3. Circuit 2 Schematic</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/IMG_7359.jpg">
+</p>
+<p align="center">
+  <em>Figure 4. Circuit 2 on Breadboard</em>
 </p>
 
 2. We measured the voltage at each test point in Figure 2.
