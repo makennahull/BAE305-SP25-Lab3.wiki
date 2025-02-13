@@ -20,7 +20,7 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-
+###Circuit 1
 1. We used the DMM to measure resistance of the three provided resistors.
 - We set the DMM to resistance.
 - We placed one lead on each side of the resistor.
@@ -37,7 +37,22 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 3. We measured the voltage at each test point in Figure 1.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
-- We connected the red lead to one test point at a time and recorded the voltage
+- We connected the red lead to one test point at a time and recorded the voltage while the switch was on
+- We repeated the above step with the switch off
+
+4. We measured the voltage across three components in Figure 1.
+- We set the DMM to voltage
+- We placed one lead on either side of each component and recorded the voltage
+- We recorded voltages for R1, LED1, and S1 with the switch on and with the switch off
+
+5. We measured the current through LED1 in Figure 1.
+- We set the DMM to current
+- We disconnected the leg of the LED1 closest to R1
+- We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off
+
+###Circuit 2
+
+
 
 
 1. What *YOU* did. How *YOU* did it.
