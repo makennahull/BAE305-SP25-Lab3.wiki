@@ -37,18 +37,18 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 3. We measured the voltage at each test point in Figure 1.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
-- We connected the red lead to one test point at a time and recorded the voltage while the switch was on
+- We connected the red lead to one test point at a time and recorded the voltage in Table 1?????? while the switch was on
 - We repeated the above step with the switch off
 
 4. We measured the voltage across three components in Figure 1.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages for R1, LED1, and S1 with the switch on and with the switch off
+- We recorded voltages in Table 1???? for R1, LED1, and S1 with the switch on and with the switch off
 
 5. We measured the current through LED1 in Figure 1.
 - We set the DMM to current
 - We disconnected the leg of the LED1 closest to R1
-- We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off
+- We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off in Table 1????
 
 ### Circuit 2
 1. We built the circuit in Figure 2.
@@ -59,7 +59,20 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
   <em>Figure 2. Circuit 2</em>
 </p>
 
-2. 
+2. We measured the voltage at each test point in Figure 2.
+- We set the DMM to voltage
+- We connected the black lead to ground (T4)
+- We connected the red lead to one test point at a time and recorded the voltage while the switch was on in Table 2???
+- We repeated the above step with the switch off
+
+3. We measured the voltage across four components in Figure 2.
+- We set the DMM to voltage
+- We placed one lead on either side of each component and recorded the voltage
+- We recorded voltages in Table 2???? for R1, LED1, R2, and S1 with the switch on and with the switch off
+
+4. We measured the current through LED1 and R2 in Figure 2.
+- We set the DMM to current
+- We connected the DMM in series with each component and recorded the current of each with the switch on and with the switch off in Table 2????
 
 
 
