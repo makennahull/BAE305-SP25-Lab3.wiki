@@ -74,48 +74,57 @@ IMG_7354.jpg
   <em>Figure 4. Circuit 2 on Breadboard</em>
 </p>
 
-2. We measured the voltage at each test point in Figure 2.
+2. We measured the voltage at each test point in Figure 3.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
 - We connected the red lead to one test point at a time and recorded the voltage while the switch was on in Table 2???
 - We repeated the above step with the switch off
 
-3. We measured the voltage across four components in Figure 2.
+3. We measured the voltage across four components in Figure 3.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
 - We recorded voltages in Table 2???? for R1, LED1, R2, and S1 with the switch on and with the switch off
 
-4. We measured the current through LED1 and R2 in Figure 2.
+4. We measured the current through LED1 and R2 in Figure 3.
 - We set the DMM to current
 - We connected the DMM in series with each component and recorded the current of each with the switch on and with the switch off in Table 2????
 
 ### Circuit 3
-1. We built the circuit in Figure 3.
+1. We built the circuit in Figure 5.
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 3.png">
 </p>
 <p align="center">
-  <em>Figure 3. Circuit 3</em>
+  <em>Figure 5. Circuit 3 Schematic</em>
 </p>
 
-2. We measured the voltage at each test point in Figure 3.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/IMG_7360.jpg">
+</p>
+<p align="center">
+  <em>Figure 5. Circuit 3 on Breadboard</em>
+</p>
+
+2. We measured the voltage at each test point in Figure 5.
 - We set the DMM to voltage
 - We connected the black lead to ground (T4)
 - We connected the red lead to one test point at a time and recorded the voltage in Table 3???
 - We completed the above steps at four levels of brightness for the LED (dim, midpoint 1, midpoint 2, and bright)
 - We adjusted the brightness of the LED by turning the potentiometer
 
-3. We measured the voltage across three components in Figure 3.
+3. We measured the voltage across three components in Figure 5.
 - We set the DMM to voltage
 - We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 3???? for R1, LED1, and R2 for each of the four LED brightness levels.
+- We recorded voltages in Table 3???? for R1, LED1, and R2 for each of the four LED brightness levels
 
-4. We measured the current through LED1 and R2 in Figure 3.
+4. We measured the current through LED1 and R2 in Figure 5.
 - We set the DMM to current
 - We connected the DMM in series with each component and recorded the current for each brightness level of the LED in Table 3????
 
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through LED1) by I<sub>B</sub> (the current through R2) for each brightness level of the LED
+
+
 
 # Test Equipment
 1. Fluke 87 V DMM
