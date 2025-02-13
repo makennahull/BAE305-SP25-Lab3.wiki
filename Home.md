@@ -140,6 +140,28 @@ IMG_7354.jpg
   <em>Figure 8. Circuit 4 on Breadboard</em>
 </p>
 
+2. We measured the voltage at each test point in Figure 7.
+- We set the DMM to voltage
+- We connected the black lead to ground (T4)
+- We connected the red lead to one test point at a time and recorded the voltage in Table 3???
+- We completed the above steps at four speeds of the motor (slow, midpoint 1, midpoint 2, and fast)
+- We adjusted the speed of the motor by turning the potentiometer
+
+3. We measured the voltage across three components in Figure 7.
+- We set the DMM to voltage
+- We placed one lead on either side of each component and recorded the voltage
+- We recorded voltages in Table 3???? for R1, M1, and R2 for each of the four motor speeds
+
+4. We measured the current through M1 and R2 in Figure 7.
+- We set the DMM to current
+- We connected the DMM in series with each component and recorded the current for each of the four motor speeds in Table 3????
+
+5. We calculated gain.
+- We divided I<sub>C</sub> (the current through M1) by I<sub>B</sub> (the current through R2) for each motor speed
+
+6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 9
+
+INSERT GRAPH HERE????? (question 5d on 4th circuit)
 
 # Test Equipment
 1. Fluke 87 V DMM
