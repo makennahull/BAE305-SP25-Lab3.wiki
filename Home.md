@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 3 of BAE305 Spring 2024
 # Lab 3 – Let's Switch: Transistors as Switches
 * By: Leah Moylan and Makenna Hull
-*Date Submitted: February 17th, 2025
+* Date Submitted: February 17th, 2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
