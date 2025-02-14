@@ -165,7 +165,7 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 
 6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 10.
 <p align="center">
-<img width=91% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 graph 2.png">
+<img width=91% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 led graph.png">
 </p>
 <p align="center">
   <em>Figure 10. Graph of I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> for Circuit 4</em>
