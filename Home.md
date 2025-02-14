@@ -207,6 +207,7 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 |LED1|0.013|0|
 
 The results obtained from step 3 of this lab are shown in the table below.
+
 **Table 3:Measurements on a circuit with an LED Connected Through a Transistor**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
