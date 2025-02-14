@@ -254,13 +254,14 @@ The results obtained from step 5 of this lab are shown in the table below.
 
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not within the tolerance as shown in table X
+When comparing circuits one and two, more specifically the current through the LED, you use tables 2 and 3. The current through the LED in Circuit One when the switch is off is 0 amps, while the current through the LED in Circuit Two when the switch is off is .003 amps. When the switch is on, the current through Circuit One is 0.013 amps, and the current through Circuit Two is 0.003amps. The second circuit includes not only the 270ohm resistor, switch, and LED, but also a transistor and 1k ohm resistor. This second circuit has a higher current through the circuit than circuit one. 
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Compared to the measured V<sub>CE</sub> on the datasheet, which is listed as 1.2V at saturation, our V<sub>CE</sub> was measured to be 0.024V. This transistor is operating in the saturation region quite handily since 0.024 volts is much smaller than the maximum voltage drop from the saturation region.
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+The voltage drop (V<sub>CE</sub>) across the transistor when the motor is at the fast setting was measured to be 0.1 volts, which can be found in Table 5. The circuit with an LED driven by a transistor was Circuit Two, found in Table 3. The voltage drop for this circuit was measured to be 0.024. The voltage drop is larger in the circuit with the motor. 
+
+With the fast setting, the current in the motor is 0.03 amps, as stated in Table 5. The LED circuit, where the LED was directly connected to the switch, was found to be 0.013 amps. Here, the current was higher in the circuit with the motor and transistor. This is thanks to the bipolar junction transistor, as it has a gain factor associated with it. This makes small input signals result in significantly larger current flows through the circuit. Motors are known to have a higher current requirement than LEDS. If the switch was barely able to support the LED, it would need the transistor switch to be able to support the motor as well. Since transistors amplify current, one would be needed for the LED and motor to operate in this scenario. 
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
