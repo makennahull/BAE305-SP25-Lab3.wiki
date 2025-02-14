@@ -185,7 +185,9 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 |1k|.99k|
 |2.2|2.3|
 
+
 2. The results obtained for step 1.2 of this lab are shown in the table below.
+
 **Table 2: Measurements in a Circuit with an LED directly connected to a switch****
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
@@ -205,10 +207,10 @@ The results obtained from step 3 of this lab are shown in the table below.
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
 |T2|1.84|4.99|
-|T3(VCE)|0.024|3.7|
-|T5(VBE)|.701|.005|
+|T3(V<sub>CE<sub/>)|0.024|3.7|
+|T5(V<sub>BE<sub/>)|.701|.005|
 |T6||4.98|.001|
-|Component|Voltage Across (Switch On)|Current Through (SWitch Off)|
+|Component|Voltage Across (Switch On)|Current Through (Switch Off)|
 |R1|3.1|0|
 |LED1|1.81|.010|
 |R2|4.28|0|
@@ -216,7 +218,6 @@ The results obtained from step 3 of this lab are shown in the table below.
 ||Current Through (Switch On)|Current Through (Switch Off)|
 |LED1(I<sub>C</sub>)|.003|.003|
 |R2(I<sub>B</sub>)|.001|.001|
-
 
 The results obtained from step 4 of this lab are shown in the table below.
 **Table 4: Controlling LED Current Using a Transistor**
