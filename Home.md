@@ -159,9 +159,9 @@ IMG_7354.jpg
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through M1) by I<sub>B</sub> (the current through R2) for each motor speed
 
-6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Table 6 and Figure 9.
+6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 9.
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 graph.png">
+<img width=91% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 graph.png">
 </p>
 <p align="center">
   <em>Figure 9. Graph of I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub></em>
