@@ -48,13 +48,12 @@ IMG_7354.jpg
 
 4. We measured the voltage across three components in Figure 1.
 - We set the DMM to voltage
-- We connected the DMM in series with each component and recorded the current when the switch was on and when the switch was off
-
+- We placed one lead on either side of each component and recorded the voltage
+- We recorded voltages in Table 3 for R1, LED1, and S1 with the switch on and with the switch off
 
 5. We measured the current through LED1 in Figure 1.
 - We set the DMM to current
-- We disconnected the leg of the LED1 closest to R1
-- We placed one lead on the disconnected leg and one lead on the end of R1 closest to the LED and recorded the current with the switch on and with the switch off in Table 2
+- We connected the DMM in series with LED1 and recorded the current when the switch was on and when the switch was off
 
 ### Circuit 2
 1. We built the circuit in Figure 3.
@@ -170,15 +169,11 @@ IMG_7354.jpg
 2. Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
-
-Numbering corresponds to Assembly Procedures
-Circuit 1
-4. 
-- We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 2 for R1, LED1, and S1 with the switch on and with the switch off
+How to connect the DMM in series to measure current
+- We disconnected one leg of the component to be measured
+- We disconnected the adjacent leg of the component adjacent to the one to be measured
+- We placed one lead on each of the disconnected legs and recorded current
+(Applies to Assembly Procedures for Circuit 1 - 5, Circuit 2 - 4, Circuit 3 - 4, and Circuit 4 - 4)
 
 # Test Results
 The results obtained for step 1.2 of this lab are shown in the table below.
@@ -191,8 +186,7 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 |2.2|2.3|
 
 2. The results obtained for step 1.2 of this lab are shown in the table below.
-
-**Table 2: Measurements in a Circuit with an LED directly connected to a switch**
+**Table 2: Measurements in a Circuit with an LED directly connected to a switch****
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
 |T1|4.99|4.99|
@@ -207,7 +201,6 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 |LED1|0.013|0|
 
 The results obtained from step 3 of this lab are shown in the table below.
-
 **Table 3:Measurements on a circuit with an LED Connected Through a Transistor**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
@@ -261,14 +254,13 @@ The results obtained from step 5 of this lab are shown in the table below.
 
 
 # Discussion
-When comparing circuits one and two, more specifically the current through the LED, you use tables 2 and 3. The current through the LED in Circuit One when the switch is off is 0 amps, while the current through the LED in Circuit Two when the switch is off is .003 amps. When the switch is on, the current through Circuit One is 0.013 amps, and the current through Circuit Two is 0.003amps. The second circuit includes not only the 270ohm resistor, switch, and LED, but also a transistor and 1k ohm resistor. This second circuit has a higher current through the circuit than circuit one. 
+Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-Compared to the measured V<sub>CE</sub> on the datasheet, which is listed as 1.2V at saturation, our V<sub>CE</sub> was measured to be 0.024V. This transistor is operating in the saturation region quite handily since 0.024 volts is much smaller than the maximum voltage drop from the saturation region.
+We were able to measure all the resistors and found out that only R5's value was not within the tolerance as shown in table X
 
-The voltage drop (V<sub>CE</sub>) across the transistor when the motor is at the fast setting was measured to be 0.1 volts, which can be found in Table 5. The circuit with an LED driven by a transistor was Circuit Two, found in Table 3. The voltage drop for this circuit was measured to be 0.024. The voltage drop is larger in the circuit with the motor. 
+Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
-With the fast setting, the current in the motor is 0.03 amps, as stated in Table 5. The LED circuit, where the LED was directly connected to the switch, was found to be 0.013 amps. Here, the current was higher in the circuit with the motor and transistor. This is thanks to the bipolar junction transistor, as it has a gain factor associated with it. This makes small input signals result in significantly larger current flows through the circuit. Motors are known to have a higher current requirement than LEDS. If the switch was barely able to support the LED, it would need the transistor switch to be able to support the motor as well. Since transistors amplify current, one would be needed for the LED and motor to operate in this scenario. 
-
+Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
