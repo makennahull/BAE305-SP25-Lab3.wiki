@@ -171,7 +171,7 @@ IMG_7354.jpg
 # Test Procedures
 How to connect the DMM in series to measure current
 - We disconnected one leg of the component to be measured
-- We disconnected the adjacent leg of the component adjacent to the one to be measured
+- We disconnected the adjacent leg of the component adjacent to the component to be measured
 - We placed one lead on each of the disconnected legs and recorded current
 (Applies to Assembly Procedures for Circuit 1 - 5, Circuit 2 - 4, Circuit 3 - 4, and Circuit 4 - 4)
 
