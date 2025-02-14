@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 3 of BAE305 Spring 2024
 # Lab 3 – Let's Switch: Transistors as Switches
 * By: Leah Moylan and Makenna Hull
-* Date Submitted: February 17th, 2025
+* Date Submitted: February 14th, 2025
 
 # Summary
 
@@ -272,4 +272,6 @@ With the fast setting, the current in the motor is 0.03 amps, as stated in Table
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, 
+In summary, the aim of this lab was to learn how diodes and BJTs work and how to build circuits that contain them. In this lab, we measured voltages and currents across an LED, a BJT, and motor controlled in one case by a switch and in one case by a potentiometer. The most important results were that 
+
+In the future, it would be a good idea to tell the class what each leg of the potentiometer connects to at the beginning of lab. It would also be wise to point out that the legs are very fragile so THEY don't break them.
