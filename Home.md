@@ -4,8 +4,8 @@
 * Date Submitted: February 17th, 2025
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn about transistors and diodes, more specifically, a bipolar junction transistor (BJT). In this lab, we controlled the current in a motor and an LED using a switch and a BJT. We found that the current through circuit elements was generally higher in the circuits with the transistor in comparison to the circuit with the LED connected directly to the switch.
+
+The goal of this lab is to learn about transistors and diodes, more specifically, a bipolar junction transistor (BJT). In this lab, we controlled the current in a motor and an LED using a switch and a BJT. We found that the current through circuit elements was generally higher in the circuits with the transistor in comparison to the circuit with the LED connected directly to the switch. We also found that as the brightness of the LED increases, the current through the circuit also increases. 
 
 # Materials 
 - Resistors (2.2Ω, 270Ω, 1kΩ)
