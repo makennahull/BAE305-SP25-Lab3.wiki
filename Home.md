@@ -120,6 +120,14 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through LED1) by I<sub>B</sub> (the current through R2) for each brightness level of the LED
 
+6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 9.
+<p align="center">
+<img width=91% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 graph.png">
+</p>
+<p align="center">
+  <em>Figure 9. Graph of I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> for Circuit 3</em>
+</p>
+
 ### Circuit 4
 1. We built the circuit in Figure 7.
 <p align="center">
@@ -155,12 +163,12 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through M1) by I<sub>B</sub> (the current through R2) for each motor speed
 
-6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 9.
+6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 10.
 <p align="center">
 <img width=91% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 graph.png">
 </p>
 <p align="center">
-  <em>Figure 9. Graph of I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub></em>
+  <em>Figure 10. Graph of I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> for Circuit 4</em>
 </p>
 
 # Test Equipment
