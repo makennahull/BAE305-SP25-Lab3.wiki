@@ -159,9 +159,13 @@ IMG_7354.jpg
 5. We calculated gain.
 - We divided I<sub>C</sub> (the current through M1) by I<sub>B</sub> (the current through R2) for each motor speed
 
-6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Figure 9
-
-INSERT GRAPH HERE????? (question 5d on 4th circuit)
+6. We displayed I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub> (voltage at T3) in Table 6 and Figure 9.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 graph.png">
+</p>
+<p align="center">
+  <em>Figure 9. Graph of I<sub>B</sub>, I<sub>C</sub>, gain, and V<sub>CE</sub></em>
+</p>
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -251,7 +255,6 @@ The results obtained from step 5 of this lab are shown in the table below.
 |R2(I<sub>B</sub>)|0.003|0.004|0.005|.006|
 |Gain(I<sub>C</sub>/I<sub>B</sub>)|1.67|2|4|5|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
