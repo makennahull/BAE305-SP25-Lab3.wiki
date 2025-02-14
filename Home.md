@@ -185,7 +185,7 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 |2.2|2.3|
 
 
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Table 2: Measurements in a Circuit with an LED directly connected to a switch****
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
