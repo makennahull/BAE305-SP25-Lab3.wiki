@@ -38,7 +38,6 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 <p align="center">
   <em>Figure 2. Circuit 1 on Breadboard</em>
 </p>
-IMG_7354.jpg
 
 3. We measured the voltage at each test point in Figure 1.
 - We set the DMM to voltage
@@ -202,7 +201,9 @@ The results obtained for step 1.2 of this lab are shown in the table below.
 ||Current Through (Switch On)| Current Through (Switch Off)|
 |LED1|0.013|0|
 
+
 The results obtained from step 3 of this lab are shown in the table below.
+
 **Table 3:Measurements on a circuit with an LED Connected Through a Transistor**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
@@ -219,7 +220,9 @@ The results obtained from step 3 of this lab are shown in the table below.
 |LED1(I<sub>C</sub>)|.003|.003|
 |R2(I<sub>B</sub>)|.001|.001|
 
+
 The results obtained from step 4 of this lab are shown in the table below.
+
 **Table 4: Controlling LED Current Using a Transistor**
 |Test Point|Voltage (Dim LED)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Bright LED| 
 |----------|----------|----------|----------|----------|
@@ -236,7 +239,9 @@ The results obtained from step 4 of this lab are shown in the table below.
 |R2(I<sub>B</sub>)|0.002|0.002|0.002|0.003|
 |Gain(I<sub>C</sub>)|0.25|0.5|1|3.33|
 
+
 The results obtained from step 5 of this lab are shown in the table below.
+
 **Table 5: Controlling Motor Current and Speed Using a Transistor**
 |Test Point|Voltage (Slow Motor)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Fast Motor)|
 |----------|----------|----------|----------|----------|
