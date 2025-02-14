@@ -17,8 +17,6 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 - A TIP31C transistor 
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 ### Circuit 1
 1. We used the DMM to measure resistance of the three provided resistors.
@@ -50,8 +48,8 @@ IMG_7354.jpg
 
 4. We measured the voltage across three components in Figure 1.
 - We set the DMM to voltage
-- We placed one lead on either side of each component and recorded the voltage
-- We recorded voltages in Table 2 for R1, LED1, and S1 with the switch on and with the switch off
+- We connected the DMM in series with each component and recorded the current when the switch was on and when the switch was off
+
 
 5. We measured the current through LED1 in Figure 1.
 - We set the DMM to current
@@ -176,7 +174,11 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-
+Numbering corresponds to Assembly Procedures
+Circuit 1
+4. 
+- We placed one lead on either side of each component and recorded the voltage
+- We recorded voltages in Table 2 for R1, LED1, and S1 with the switch on and with the switch off
 
 # Test Results
 The results obtained for step 1.2 of this lab are shown in the table below.
