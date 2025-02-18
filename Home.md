@@ -29,7 +29,7 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 1.png">
 </p>
 <p align="center">
-  <em>Figure 1. Circuit 1 Schematic</em>
+  <em>Figure 1. Circuit 1 Schematic (Picture from Lab 3 Manual, Canvas)</em>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 2.png">
 </p>
 <p align="center">
-  <em>Figure 3. Circuit 2 Schematic</em>
+  <em>Figure 3. Circuit 2 Schematic (Picture from Lab 3 Manual, Canvas)</em>
 </p>
 
 <p align="center">
@@ -91,7 +91,7 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 3.png">
 </p>
 <p align="center">
-  <em>Figure 5. Circuit 3 Schematic</em>
+  <em>Figure 5. Circuit 3 Schematic (Picture from Lab 3 Manual, Canvas)</em>
 </p>
 
 <p align="center">
@@ -134,7 +134,7 @@ The goal of this lab is to learn about transistors and diodes, more specifically
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab3/blob/main/lab 3 circuit 4.png">
 </p>
 <p align="center">
-  <em>Figure 7. Circuit 4 Schematic</em>
+  <em>Figure 7. Circuit 4 Schematic (Picture from Lab 3 Manual, Canvas)</em>
 </p>
 
 <p align="center">
